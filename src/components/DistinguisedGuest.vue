@@ -44,7 +44,7 @@ const guestsList: GuestProps[] = [
   {
     imageUrl: "/imagenesSpeakers/andrew2.jpg",
     name: "Andrew Seely",
-    title: "Information Technology and Cybersecurity Consultant",
+    title: "Vice President Computer Society Membership and Geographic Activities",
     company: "",
     specialty: "Experienced educator, leader, manager, engineer, and author, with 30 years of progressive accomplishment.",
     bio: "",
