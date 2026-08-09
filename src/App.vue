@@ -13,6 +13,7 @@ import FAQ from "./components/FAQ.vue";
 import Footer from "./components/Footer.vue";
 import Pricing from "./components/Pricing.vue";
 import DistinguisedGuest from "./components/DistinguisedGuest.vue";
+import Agenda from "./components/Agenda.vue";
 //import AboutUs from "./views/AboutUs.vue";
 
 </script>
@@ -27,6 +28,7 @@ import DistinguisedGuest from "./components/DistinguisedGuest.vue";
   <template v-if="$route.path === '/'">
     <Hero />
     <Benefits />
+    <Agenda />
     <DistinguisedGuest/>
     <Sponsors />
     <Features />

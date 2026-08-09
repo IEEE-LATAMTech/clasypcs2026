@@ -36,6 +36,10 @@ interface PreviousEdition {
 
 const mainRoutes: RouteProps[] = [
   {
+    href: "#agenda",
+    label: "Agenda",
+  },
+  {
     href: "#pricing",
     label: "Pricing",
   },
