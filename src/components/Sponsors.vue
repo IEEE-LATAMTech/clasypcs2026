@@ -50,6 +50,19 @@ Best regards,`
       </Marquee>
     </div>
 
+    <div class="text-center mt-16 mb-4">
+      <h3 class="text-sm uppercase tracking-wider text-muted-foreground mb-6">Silver Sponsors</h3>
+      <div class="flex justify-center">
+        <div class="p-4 rounded-xl bg-white">
+          <img
+            src="/GRSS_logo.svg"
+            alt="IEEE Geoscience and Remote Sensing Society (GRSS)"
+            class="h-16 object-contain"
+          />
+        </div>
+      </div>
+    </div>
+
     <div class="text-center mt-12">
       <div class="p-6 bg-gradient-to-r from-[#D247BF]/10 to-primary/10 rounded-xl border border-primary/20">
         <h3 class="text-xl font-bold mb-2">Want to be a Sponsor?</h3>
