@@ -109,21 +109,13 @@ Best regards,`
         </div>
         <h3 class="text-xl font-bold">Scholarship Application</h3>
         <p class="text-muted-foreground text-sm flex-1">
-          Outstanding Computer Society members can apply for a scholarship recognizing commitment and contributions to the CS community.
+          The scholarship application period for CLASYPCS 2026 has closed. Thank you to everyone who applied.
         </p>
         <Button
-          as-child
-          class="w-full bg-gradient-to-r from-[#D247BF] to-primary hover:opacity-90 text-white font-semibold"
+          disabled
+          class="w-full bg-muted text-muted-foreground font-semibold cursor-not-allowed"
         >
-          <a
-            href="https://forms.gle/Ug7saaZE3UpsQTqY9"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex items-center justify-center gap-2"
-          >
-            Apply for Scholarship
-            <ExternalLink class="w-4 h-4" />
-          </a>
+          Applications Closed
         </Button>
       </div>
     </div>

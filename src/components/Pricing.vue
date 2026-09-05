@@ -24,9 +24,9 @@ const rows: PricingRow[] = [
 ];
 
 const deadlines = [
-  { label: "Early Bird", period: "Until July 26", color: "bg-green-500/10 text-green-600 dark:text-green-400 border-green-500/20" },
-  { label: "Regular", period: "July 26 – August 09", color: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20" },
-  { label: "Late", period: "August 10 – August 21", color: "bg-orange-500/10 text-orange-600 dark:text-orange-400 border-orange-500/20" },
+  { label: "Early Bird", period: "Until August 15", color: "bg-green-500/10 text-green-600 dark:text-green-400 border-green-500/20" },
+  { label: "Regular", period: "August 16 – August 31", color: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20" },
+  { label: "Late", period: "September 1 – September 5", color: "bg-orange-500/10 text-orange-600 dark:text-orange-400 border-orange-500/20" },
 ];
 
 const phaseLabel: Record<string, string> = {
@@ -70,17 +70,38 @@ const phaseClass: Record<string, string> = {
       </div>
     </div>
 
+    <!-- CONESCAPAN / LatamTech Early Bird Banner -->
+    <div class="mb-8">
+      <div class="max-w-4xl mx-auto bg-gradient-to-r from-[#D247BF]/10 to-primary/10 rounded-xl border border-primary/20 p-5 text-center">
+        <h3 class="text-xl font-bold mb-2 flex items-center justify-center gap-2">
+          🏆
+          <span class="text-transparent bg-gradient-to-r from-[#D247BF] to-primary bg-clip-text">
+            Accepted to CONESCAPAN or LatamTech?
+          </span>
+        </h3>
+        <p class="text-muted-foreground mb-4">
+          If you were accepted to present at CONESCAPAN or LatamTech, you keep access to the Early Bird fee regardless of when you register. Contact us to claim it.
+        </p>
+        <a
+          href="mailto:ieee.clasypcs@gmail.com?subject=CONESCAPAN%2FLatamTech%20Early%20Bird%20Request"
+          class="inline-flex items-center px-6 py-2.5 bg-gradient-to-r from-[#D247BF] to-primary text-white font-semibold rounded-lg hover:opacity-90 transition-opacity"
+        >
+          Email ieee.clasypcs@gmail.com
+        </a>
+      </div>
+    </div>
+
     <!-- Scholarship Banner -->
     <div class="mb-8">
       <div class="max-w-4xl mx-auto bg-gradient-to-r from-[#D247BF]/10 to-primary/10 rounded-xl border border-primary/20 p-5 text-center">
         <h3 class="text-xl font-bold mb-2 flex items-center justify-center gap-2">
           🎓
           <span class="text-transparent bg-gradient-to-r from-[#D247BF] to-primary bg-clip-text">
-            Scholarships Available!
+            Scholarship Applications Closed
           </span>
         </h3>
         <p class="text-muted-foreground">
-          Are you an outstanding Computer Society member? Apply for a scholarship and join CLASYPCS 2026 as a recognition of your commitment and contributions to the CS community.
+          The scholarship application period for CLASYPCS 2026 has closed. Thank you to everyone who applied.
         </p>
       </div>
     </div>
