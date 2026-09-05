@@ -1,3 +1,15 @@
+<script setup lang="ts">
+import {
+  Card,
+  CardHeader,
+  CardTitle,
+  CardContent,
+  CardFooter,
+} from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import InstagramIcon from "@/icons/InstagramIcon.vue";
+</script>
+
 <template>
   <section
     id="community"
@@ -20,7 +32,7 @@
             </div>
             
             <CardTitle class="text-4xl md:text-5xl font-bold">
-              <Instagram
+              <InstagramIcon
                 class="w-20 h-20 m-auto mb-4"
               />
               Ready to join this

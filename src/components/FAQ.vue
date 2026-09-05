@@ -72,15 +72,9 @@ const FAQList: FAQProps[] = [
     <h3 class="font-medium mt-4">
       Still have questions?
       <a
-        href="#"
-        class="text-muted-foreground"
-      >
-        <a
-          href="#"
-          class="underline"
-          >Contact us</a
-        >
-      </a>
+        href="#registration"
+        class="text-muted-foreground underline"
+      >Contact us</a>
     </h3>
   </section>
 </template>
