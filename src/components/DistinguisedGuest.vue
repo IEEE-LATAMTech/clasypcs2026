@@ -42,20 +42,6 @@ const guestsList: GuestProps[] = [
     ],
   },
   {
-    imageUrl: "/imagenesSpeakers/andrew2.jpg",
-    name: "Andrew Seely",
-    title: "Vice President Computer Society Membership and Geographic Activities",
-    company: "",
-    specialty: "Experienced educator, leader, manager, engineer, and author, with 30 years of progressive accomplishment.",
-    bio: "",
-    socialNetworks: [
-      {
-        name: "LinkedIn",
-        url: "https://www.linkedin.com/in/andrewseelytampa/",
-      },
-    ],
-  },
-  {
     imageUrl: "/imagenesSpeakers/eric3.jpg",
     name: "Eric Berkowitz",
     title: "Senior Membership Marketing Leader",
@@ -70,30 +56,16 @@ const guestsList: GuestProps[] = [
     ],
   },
   {
-    imageUrl: "/imagenesTeam/waldir.jpeg",
-    name: "Waldir Ventura",
-    title: "IEEE Region 9 Advisor",
+    imageUrl: "/imagenesSpeakers/anthony_maglaqui.jpeg",
+    name: "Anthony Maglaqui",
+    title: "IEEE CS Staff",
     company: "",
-    specialty: "Advisor for IEEE Region 9 Student & Young Professional activities",
+    specialty: "Member and Geographic Activities Specialist at IEEE CS",
     bio: "",
     socialNetworks: [
       {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/waldirventura/",
-      },
-    ],
-  },
-  {
-    imageUrl: "/imagenesSpeakers/biswarup.jpg",
-    name: "Biswarup Ray",
-    title: "Chair of IEEE Computer Society SYP 2026",
-    company: "",
-    specialty: "Computer Society SYP Chair. Senior AI Engineering at ZS",
-    bio: "",
-    socialNetworks: [
-      {
-        name: "LinkedIn",
-        url: "https://www.linkedin.com/in/biswarup-ray/",
+        url: "https://www.linkedin.com/in/anthony-maglaqui-651ba6a6/",
       },
     ],
   },
