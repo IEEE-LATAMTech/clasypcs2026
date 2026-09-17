@@ -28,15 +28,15 @@ interface AgendaDayRaw {
 
 const agendaData: AgendaDayRaw[] = [
   {
-    id: "day1",
-    shortLabel: "Day 1",
+    id: "day0",
+    shortLabel: "Day 0",
     dateLabel: "Sept 20",
     heading: "Arrival & Welcome",
     allDay: [
       {
-        title: "National Tour",
+        title: "National Tourism",
         blurb: "Explore Costa Rica with fellow delegates before the program starts.",
-        tag: "Optional · cost covered by participant",
+        tag: "Optional, covered by each participant",
         description:
           "IEEE regional events aren't just about the technical sessions — they're about the people you meet along the way. Before CLASYPCS officially kicks off, take a free day to explore Costa Rica with fellow delegates who are already starting to arrive. It's self-organized and optional, but it's often where the first real friendships of the week begin.",
       },
@@ -50,7 +50,7 @@ const agendaData: AgendaDayRaw[] = [
             title: "Hotel Check-in",
             blurb: "Settle in and get ready for the days ahead.",
             description:
-              "With delegations arriving from all over LATAM, check-in gives everyone time to settle into their rooms, unpack, and shake off the travel before the week gets going. Grab your key, meet your roommates, and get ready — the Welcome Cocktail is just a few hours away.",
+              "With delegations arriving from all over LATAM, check-in gives everyone time to settle into their rooms, unpack, and shake off the travel before the week gets going. Grab your key, meet your roommates, and get ready for the days ahead.",
           },
         ],
       },
@@ -69,108 +69,99 @@ const agendaData: AgendaDayRaw[] = [
         duration: 120,
         sessions: [
           {
-            title: "Welcome Cocktail",
-            blurb: "First toast and networking with speakers, staff, and delegations.",
-            tag: "Local food · paid by attendees",
+            title: "Local Food — La Concha de la Lora",
+            blurb: "First dinner together, tasting local food with speakers, staff, and delegations.",
+            tag: "Paid by attendees",
             description:
-              "The night CLASYPCS truly begins. Organizers, honorary speakers, and delegates from across the region share a toast and a few opening words before mingling over local food. It's the first real chance to put faces to names — start those conversations now, because you'll be seeing these people all week.",
+              "The night CLASYPCS truly begins. Delegates head to \"La Concha de la Lora\" for a taste of local food and the first real chance to put faces to names — start those conversations now, because you'll be seeing these people all week.",
           },
         ],
       },
     ],
   },
   {
-    id: "day2",
-    shortLabel: "Day 2",
+    id: "day1",
+    shortLabel: "Day 1",
     dateLabel: "Sept 21",
     heading: "CLASYPCS Main Day",
     blocks: [
       {
-        start: "7:30 AM",
-        duration: 30,
+        start: "7:00 AM",
+        duration: 60,
         sessions: [{ title: "CLASYPCS Registration", blurb: "Badge pickup and check-in." }],
       },
       {
         start: "8:00 AM",
-        duration: 30,
+        duration: 20,
         sessions: [
           {
             title: "CLASYPCS Opening Ceremony",
             blurb: "Meet the organizing committee and learn what's ahead over the next three days.",
-            tag: "Team & staff presentation",
+            tag: "Speakers: Cristóbal, Esteban, Grace and Andrew",
             description:
               "The organizing committee, staff, and IEEE R9 leadership step up to officially open the event, share what's ahead over the next three days, and make sure you know exactly who to go to if you need anything. Expect a warm welcome, a nod to this year's sponsors, and introductions to the people who made CLASYPCS 2026 happen.",
           },
         ],
       },
       {
-        start: "8:30 AM",
-        duration: 60,
+        start: "8:25 AM",
+        duration: 35,
         sessions: [
           {
             title: "IEEE-CS Training",
             blurb: "Lightning talks on IEEE-CS's structure, SYP track, and funding opportunities.",
-            tag: "Tracks: SYP · Funding (Eric)",
+            tag: "Tracks: TechX (Cristóbal) · SYP Initiatives (Ari) · Funding (Eric) · Anthony · SYP R9 (Natasha)",
             description:
               "LATAM has historically had one of the lowest participation rates in IEEE Computer Society's formal structures — this session is designed to change that. Through fast-paced lightning talks, you'll learn what IEEE-CS actually is, how it's organized, and where the SYP track and funding opportunities (hosted by Eric) fit in. Come with questions — this is the crash course most LATAM members never got.",
           },
         ],
       },
       {
-        start: "9:30 AM",
-        duration: 30,
+        start: "9:00 AM",
+        duration: 10,
         sessions: [{ title: "Coffee Break", blurb: "Recharge and network informally.", tag: "Break" }],
       },
       {
-        start: "10:00 AM",
-        duration: 60,
+        start: "9:20 AM",
+        duration: 80,
         sessions: [
           {
             title: "Workshop 1 — Applying for Grants in CS",
             blurb: "Learn the step-by-step process to apply for IEEE-CS grants, including underused funds most LATAM applicants overlook.",
+            tag: "Eric and Anthony",
             description:
               "Grants exist specifically to fund student and young-professional projects in Computer Science — but almost no one from LATAM applies, mostly because nobody explains how. This hands-on workshop walks you through the entire process, from finding the right call to defending your proposal, and spotlights the grants that go unclaimed every year simply because the region doesn't know they exist. You'll leave with a real, guided draft of your own proposal.",
           },
           {
             title: "Workshop 2 — Designing a CS Activity",
-            blurb: "Learn to design chapter activities by tapping IEEE-CS's speaker programs, funding, and cross-society network.",
+            blurb: "Learn to design chapter activities: availability, contracts, economy, logistics, and CLE.",
+            tag: "Ariana & Pedro",
             description:
               "Every activity you plan for your chapter can go further than you think — if you know how to use IEEE Computer Society's full network. This workshop shows you how to bring in funded speakers, tap into available grants, and team up with other IEEE societies, so your local initiatives end up bigger and better resourced than you'd ever manage alone.",
-          },
-          {
-            title: "Mentors Training",
-            blurb: "Mentors align on a shared methodology before meeting their mentees.",
-            description:
-              "Before mentors meet their mentees, they need to be speaking the same language. This session aligns every mentor around a shared methodology, expectations, and best practices — so that every mentoring conversation this week, from the first session to the last, actually moves the needle for the person on the other side.",
           },
         ],
       },
       {
-        start: "11:00 AM",
-        duration: 60,
+        start: "10:45 AM",
+        duration: 75,
         sessions: [
           {
-            title: "R9 CS Chapter's Showcase",
-            blurb: "See real project highlights and lessons learned from Region 9 chapters.",
+            title: "Workshop 3 — Technical Activity",
+            blurb: "A hands-on look at the impacts of AI in software engineering, led by Grace.",
+            tag: "Grace",
             description:
-              "Region 9's Computer Society chapters rarely get a stage to show each other what they've built — this is that stage. Chapters take turns presenting their projects, wins, and hard-earned lessons, so you walk away with ideas worth stealing (and maybe some recognition for what your own chapter is already doing right).",
-          },
-          {
-            title: "Mentoring — Session 1",
-            blurb: "First 1:1 conversation to set expectations with your mentor.",
-            description:
-              "Your first sit-down with your assigned mentor — a small-group or 1:1 conversation to break the ice, set expectations, and figure out what you actually want to get out of the mentoring relationship over the rest of the event.",
+              "Grace leads a deep dive into how AI is reshaping software engineering in practice, not theory. Expect a genuinely technical, industry-grade session aimed at the skills that are becoming non-negotiable for anyone building software today.",
           },
         ],
       },
       {
         start: "12:00 PM",
-        duration: 60,
+        duration: 75,
         sessions: [{ title: "Lunch", tag: "Meal" }],
       },
       {
-        start: "1:00 PM",
-        duration: 60,
+        start: "1:15 PM",
+        duration: 45,
         sessions: [
           {
             title: "Local Activity — Coffee Workshop",
@@ -182,60 +173,32 @@ const agendaData: AgendaDayRaw[] = [
       },
       {
         start: "2:00 PM",
-        duration: 90,
+        duration: 60,
         sessions: [
           {
-            title: "GRSS/CS Workshop",
+            title: "Workshop 4 — GRSS/CS",
             blurb: "Discover where Computer Science meets Geoscience & Remote Sensing.",
             description:
               "Computer Science rarely gets paired with Geoscience and Remote Sensing at LATAM events — which is exactly why this joint session exists. GRSS and CS come together on a shared technical topic, opening your eyes to how much overlap, and opportunity, exists between IEEE societies you might never have considered working with.",
           },
-          {
-            title: "Hackathon Presentation",
-            blurb: "Topic and details to be announced.",
-            tag: "TBD",
-          },
         ],
       },
       {
-        start: "3:30 PM",
-        duration: 30,
-        sessions: [{ title: "Coffee Break", blurb: "Recharge and network informally.", tag: "Break" }],
+        start: "3:00 PM",
+        duration: 20,
+        sessions: [{ title: "Coffee Break", blurb: "Hackathon release.", tag: "Break" }],
       },
       {
-        start: "4:00 PM",
-        duration: 60,
+        start: "3:20 PM",
+        duration: 160,
         sessions: [
           {
-            title: "Workshop 4 — Technical Activity",
-            blurb: "A hands-on look at the impacts of AI in software engineering, led by Grace.",
-            tag: "Grace",
-            description:
-              "Grace leads a deep dive into how AI is reshaping software engineering in practice, not theory. Expect a genuinely technical, industry-grade session aimed at the skills that are becoming non-negotiable for anyone building software today.",
+            title: "Workshop 5 — Hackathon",
+            blurb: "Kickoff for the CLASYPCS hackathon.",
           },
           {
-            title: "Workshop 5 — Technical Activity",
-            blurb: "A second industry-led technical deep dive, running in parallel with Workshop 4.",
-            description:
-              "Running alongside Workshop 4, this second industry-led session tackles a different technical topic chosen by the speaker — another chance to pick up frontier skills that go straight onto your resume.",
-          },
-          {
-            title: "Mentoring — Session 2",
-            blurb: "Follow-up conversation to build on the first mentoring session.",
-            description:
-              "The second mentoring conversation of the week, building directly on what came up in session one. This is where the relationship starts to get specific — real questions, real feedback, real follow-through.",
-          },
-        ],
-      },
-      {
-        start: "5:00 PM",
-        duration: 60,
-        sessions: [
-          {
-            title: "IEEE-CS Training — Closing Remarks",
-            blurb: "Lightning talks plus an open Q&A on IEEE-CS volunteering opportunities.",
-            description:
-              "IEEE-CS runs dozens of volunteering initiatives that almost nobody in LATAM knows exist. This closing session uses rapid-fire lightning talks to surface them, then opens the floor for an honest Q&A — bring every question you have about how to actually start volunteering.",
+            title: "Mentoring",
+            blurb: "Mentor and mentee conversations, running in parallel with the hackathon.",
           },
         ],
       },
@@ -254,19 +217,33 @@ const agendaData: AgendaDayRaw[] = [
       {
         start: "7:00 PM",
         duration: 60,
+        sessions: [{ title: "Dinner", tag: "Meal" }],
+      },
+      {
+        start: "8:00 PM",
+        duration: 45,
         sessions: [
           {
-            title: "Dinner, Awards & Recognitions",
-            blurb: "Formal dinner with Regional Challenge awards and folk dancing.",
-            tag: "Regional Challenge Awards",
-            description:
-              "A formal sit-down dinner built around recognizing the teams and chapters who competed in the Regional Challenge. Expect an awards ceremony, some well-earned applause, and folk dancing to close things out on a high note.",
+            title: "Traditional Dancing",
+            blurb: "Folk dancing to close out the day.",
           },
         ],
       },
       {
-        start: "8:00 PM",
-        duration: 90,
+        start: "9:00 PM",
+        duration: 30,
+        sessions: [
+          {
+            title: "R9 CS Chapter's Showcase",
+            blurb: "See real project highlights and lessons learned from Region 9 chapters.",
+            description:
+              "Region 9's Computer Society chapters rarely get a stage to show each other what they've built — this is that stage. Chapters take turns presenting their projects, wins, and hard-earned lessons, so you walk away with ideas worth stealing (and maybe some recognition for what your own chapter is already doing right).",
+          },
+        ],
+      },
+      {
+        start: "9:30 PM",
+        duration: 30,
         sessions: [
           {
             title: "Nations Fair",
@@ -279,60 +256,61 @@ const agendaData: AgendaDayRaw[] = [
     ],
   },
   {
-    id: "day3",
-    shortLabel: "Day 3",
+    id: "day2",
+    shortLabel: "Day 2",
     dateLabel: "Sept 22",
     heading: "Closing & LATAMTech Handoff",
     blocks: [
       {
         start: "8:00 AM",
-        duration: 30,
-        sessions: [{ title: "LATAMTech Registration", tag: "LATAMTech" }],
-      },
-      {
-        start: "8:30 AM",
-        duration: 30,
-        sessions: [{ title: "LATAMTech Opening Ceremony", tag: "LATAMTech" }],
-      },
-      {
-        start: "9:00 AM",
         duration: 60,
         sessions: [
           {
-            title: "IEEE CS 80th Anniversary + CS Lightning Talks",
-            blurb: "Celebrate IEEE-CS's 80th anniversary and hear quick takes on current Computer Society topics.",
-            description:
-              "2026 marks 80 years of IEEE Computer Society — a milestone worth pausing for. This session opens with a commemorative look back at CS's history and impact, then shifts into lightning talks covering what the society is working on right now.",
+            title: "Hackathon Presentation",
+            blurb: "Teams present what they built during the hackathon.",
+          },
+        ],
+      },
+      {
+        start: "9:00 AM",
+        duration: 30,
+        sessions: [
+          {
+            title: "LATAMTECH Opening",
+            blurb: "Esteban welcomes the event; Grace on CS and challenges in Latin America.",
+            tag: "LATAMTech",
+          },
+          {
+            title: "Hackathon Evaluation",
+            blurb: "Judges evaluate the hackathon submissions.",
+          },
+        ],
+      },
+      {
+        start: "9:30 AM",
+        duration: 30,
+        sessions: [
+          {
+            title: "Coffee Break",
+            blurb: "IEEE CS 80th anniversary cake.",
+            tag: "Break",
           },
         ],
       },
       {
         start: "10:00 AM",
-        duration: 30,
-        sessions: [{ title: "Coffee Break", blurb: "Recharge and network informally.", tag: "Break" }],
-      },
-      {
-        start: "10:30 AM",
-        duration: 60,
-        sessions: [
-          {
-            title: "Sponsors Space",
-            blurb: "Meet sponsors and explore real job, internship, and product opportunities.",
-            description:
-              "This is where CLASYPCS gets practical: sponsors set up to talk directly with you about jobs, internships, and the products they're building. Come with your resume and your questions — the connections you make here can outlast the event itself.",
-          },
-          { title: "LATAMTech Keynote 1", tag: "LATAMTech" },
-        ],
+        duration: 40,
+        sessions: [{ title: "CS Lightning Talks", tag: "LATAMTech" }],
       },
       {
         start: "11:30 AM",
         duration: 30,
         sessions: [
           {
-            title: "CLASYPCS Closing Remarks",
+            title: "CLASYPCS Closing Remarks & Hackathon Awards",
             blurb: "Wrap-up and calls to action — grants, volunteering — before LATAMTech continues.",
             description:
-              "LATAMTech keeps going, but this is the moment CLASYPCS officially wraps. The organizing committee closes out the three days with final thoughts and a clear set of calls to action — apply for that grant, start volunteering, stay in touch with the people you met.",
+              "LATAMTech keeps going, but this is the moment CLASYPCS officially wraps. The organizing committee closes out the event with final thoughts, hackathon awards, and a clear set of calls to action — apply for that grant, start volunteering, stay in touch with the people you met.",
           },
         ],
       },
@@ -478,7 +456,7 @@ const LATAMTECH_URL = "https://2026.ieee-latamtech.org/";
 
     <!-- LATAMTech handoff -->
     <div
-      v-if="currentDay.id === 'day3'"
+      v-if="currentDay.id === 'day2'"
       class="mt-10 p-6 rounded-xl border border-primary/20 bg-gradient-to-r from-[#D247BF]/10 to-primary/10 text-center max-w-4xl mx-auto"
     >
       <div class="flex justify-center mb-2">

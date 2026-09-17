@@ -53,8 +53,12 @@ const serviceList: ServiceProps[] = [
       Where the Experience Happens    </h2>
     <h3 class="md:w-1/2 mx-auto text-base text-center text-muted-foreground mb-6">
       Our event takes place at the
-      <a href="https://www.marriott.com/en-us/hotels/sjofp-four-points-san-jose-costa-rica/overview/" target="_blank" rel="noopener noreferrer" class="text-primary underline">Four Points by Sheraton San José Costa Rica</a> — Pura Vida!
+      <a href="https://www.marriott.com/en-us/hotels/sjoph-four-points-san-jose-sabana/overview/" target="_blank" rel="noopener noreferrer" class="text-primary underline">Four Points by Sheraton San José Costa Rica</a> — Pura Vida!
     </h3>
+    <p class="md:w-1/2 mx-auto text-sm text-center text-muted-foreground mb-6">
+      Ave 6, San Bosco, Street 28, 300 m south from Pizza Hut ·
+      <a href="https://share.google/1AXMlGzQn0IK5cRet" target="_blank" rel="noopener noreferrer" class="text-primary underline">View on Google Maps</a>
+    </p>
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
     <div
